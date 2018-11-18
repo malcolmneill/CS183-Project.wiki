@@ -5,3 +5,27 @@ https://www.youtube.com/playlist?list=PL_ZUs2eBjBisuVovxgi0TJJOqoaDXAjvU
 
 Website of App called Shotnote that is similar to ours:
 http://www.shotnote.me/about/
+
+Planned Features
+
+profile page    
+   - bio
+   - profile picture
+   - All of the user's posts.
+feed            
+   - local pictures
+   - pictures from people you follow
+explore page    
+   - to find diff accounts / locations
+   - Search bar
+notifications   
+   - follows 
+   - comments on your posts
+
+On each post
+   - picture
+   - poster can control who can see the post (only local people within 'x' amount of miles and/or all followers)
+   - likes
+   - comments
+
+
