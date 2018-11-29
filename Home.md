@@ -6,6 +6,9 @@ https://www.youtube.com/playlist?list=PL_ZUs2eBjBisuVovxgi0TJJOqoaDXAjvU
 Website of App called Shotnote that is similar to ours:
 http://www.shotnote.me/about/
 
+Instagram Profile page implemented in html/css/js:
+https://codepen.io/GeorgePark/pen/VXrwOP
+
 Planned Features
 
 * profile page    
